@@ -1,0 +1,220 @@
+{
+	"schema": 2,
+	"id": "deck-lotr-places-en",
+	"language": "en",
+	"title": {
+		"en": "The Lord of the Rings: Places",
+		"tr": "The Lord of the Rings: Places"
+	},
+	"tags": [],
+	"cover": "",
+	"icon": "icon.png",
+	"iconAuto": false,
+	"items": [
+		{
+			"id": "the_shire",
+			"image": "img/the_shire.png",
+			"name": {
+				"en": "The Shire",
+				"tr": "The Shire"
+			}
+		},
+		{
+			"id": "bag_end",
+			"image": "img/bag_end.png",
+			"name": {
+				"en": "Bag End",
+				"tr": "Bag End"
+			}
+		},
+		{
+			"id": "bree",
+			"image": "img/bree.png",
+			"name": {
+				"en": "Bree",
+				"tr": "Bree"
+			}
+		},
+		{
+			"id": "prancing_pony",
+			"image": "img/prancing_pony.png",
+			"name": {
+				"en": "The Prancing Pony",
+				"tr": "The Prancing Pony"
+			}
+		},
+		{
+			"id": "old_forest",
+			"image": "img/old_forest.png",
+			"name": {
+				"en": "The Old Forest",
+				"tr": "The Old Forest"
+			}
+		},
+		{
+			"id": "barrow_downs",
+			"image": "img/barrow_downs.png",
+			"name": {
+				"en": "Barrow-downs",
+				"tr": "Barrow-downs"
+			}
+		},
+		{
+			"id": "weathertop",
+			"image": "img/weathertop.png",
+			"name": {
+				"en": "Weathertop",
+				"tr": "Weathertop"
+			}
+		},
+		{
+			"id": "moria",
+			"image": "img/moria.png",
+			"name": {
+				"en": "Moria",
+				"tr": "Moria"
+			}
+		},
+		{
+			"id": "rivendell",
+			"image": "img/rivendell.png",
+			"name": {
+				"en": "Rivendell",
+				"tr": "Rivendell"
+			}
+		},
+		{
+			"id": "lothlorien",
+			"image": "img/lothlorien.png",
+			"name": {
+				"en": "Lothlórien",
+				"tr": "Lothlórien"
+			}
+		},
+		{
+			"id": "grey_havens",
+			"image": "img/grey_havens.png",
+			"name": {
+				"en": "The Grey Havens",
+				"tr": "The Grey Havens"
+			}
+		},
+		{
+			"id": "mirkwood",
+			"image": "img/mirkwood.png",
+			"name": {
+				"en": "Mirkwood",
+				"tr": "Mirkwood"
+			}
+		},
+		{
+			"id": "fangorn_forest",
+			"image": "img/fangorn_forest.png",
+			"name": {
+				"en": "Fangorn Forest",
+				"tr": "Fangorn Forest"
+			}
+		},
+		{
+			"id": "edoras",
+			"image": "img/edoras.png",
+			"name": {
+				"en": "Edoras",
+				"tr": "Edoras"
+			}
+		},
+		{
+			"id": "helms_deep",
+			"image": "img/helms_deep.png",
+			"name": {
+				"en": "Helm's Deep",
+				"tr": "Helm's Deep"
+			}
+		},
+		{
+			"id": "lonely_mountain",
+			"image": "img/lonely_mountain.png",
+			"name": {
+				"en": "The Lonely Mountain",
+				"tr": "The Lonely Mountain"
+			}
+		},
+		{
+			"id": "minas_tirith",
+			"image": "img/minas_tirith.png",
+			"name": {
+				"en": "Minas Tirith",
+				"tr": "Minas Tirith"
+			}
+		},
+		{
+			"id": "argonath",
+			"image": "img/argonath.png",
+			"name": {
+				"en": "The Argonath",
+				"tr": "The Argonath"
+			}
+		},
+		{
+			"id": "paths_of_the_dead",
+			"image": "img/paths_of_the_dead.png",
+			"name": {
+				"en": "Paths of the Dead",
+				"tr": "Paths of the Dead"
+			}
+		},
+		{
+			"id": "isengard",
+			"image": "img/isengard.png",
+			"name": {
+				"en": "Isengard",
+				"tr": "Isengard"
+			}
+		},
+		{
+			"id": "dead_marshes",
+			"image": "img/dead_marshes.png",
+			"name": {
+				"en": "The Dead Marshes",
+				"tr": "The Dead Marshes"
+			}
+		},
+		{
+			"id": "black_gate",
+			"image": "img/black_gate.png",
+			"name": {
+				"en": "The Black Gate",
+				"tr": "The Black Gate"
+			}
+		},
+		{
+			"id": "minas_morgul",
+			"image": "img/minas_morgul.png",
+			"name": {
+				"en": "Minas Morgul",
+				"tr": "Minas Morgul"
+			}
+		},
+		{
+			"id": "mount_doom",
+			"image": "img/mount_doom.png",
+			"name": {
+				"en": "Mount Doom",
+				"tr": "Mount Doom"
+			}
+		}
+	],
+	"iconCards": [
+		"the_shire",
+		"rivendell",
+		"minas_tirith",
+		"mount_doom"
+	],
+	"iconPick": [
+		"the_shire",
+		"rivendell",
+		"minas_tirith",
+		"mount_doom"
+	],
+	"noCopy": false
+}

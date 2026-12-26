@@ -1,47 +1,19 @@
 #!/usr/bin/env python3
-"""LOTR paketini üretir: python tools/build.py   (gereken: pip install pillow)
+"""LOTR destelerini üretir: python tools/build.py   (gereken: pip install pillow)
 
 kaynak/<id>.png|jpg|jpeg|webp varsa 512x512 kırpar, yoksa isimli geçici kart çizer.
-kaynak/icon.* varsa paket ikonu olur.
+İkon adları ve kart listeleri: tools/decks.py
 """
 import json
 import unicodedata
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
+from decks import DECKS
+
 ROOT = Path(__file__).resolve().parent.parent
-SRC, OUT = ROOT / "kaynak", ROOT / "lotr"
+SRC = ROOT / "kaynak"
 SIZE = 512
-
-# (id, İngilizce, Türkçe, geçici kart rengi)
-CARDS = [
-    ("frodo_baggins", "Frodo Baggins", "Frodo Baggins", "#4f6b3a"),
-    ("samwise_gamgee", "Samwise Gamgee", "Samwise Gamgee", "#4f6b3a"),
-    ("merry_brandybuck", "Merry Brandybuck", "Merry Brandybuck", "#4f6b3a"),
-    ("pippin_took", "Pippin Took", "Pippin Took", "#4f6b3a"),
-    ("bilbo_baggins", "Bilbo Baggins", "Bilbo Baggins", "#4f6b3a"),
-    ("gandalf", "Gandalf", "Gandalf", "#59616e"),
-    ("saruman", "Saruman", "Saruman", "#59616e"),
-    ("radagast", "Radagast", "Radagast", "#59616e"),
-    ("aragorn", "Aragorn", "Aragorn", "#2f5573"),
-    ("boromir", "Boromir", "Boromir", "#2f5573"),
-    ("faramir", "Faramir", "Faramir", "#2f5573"),
-    ("denethor", "Denethor", "Denethor", "#2f5573"),
-    ("theoden", "Théoden", "Théoden", "#8a6424"),
-    ("eowyn", "Éowyn", "Éowyn", "#8a6424"),
-    ("eomer", "Éomer", "Éomer", "#8a6424"),
-    ("grima_wormtongue", "Gríma Wormtongue", "Gríma Solucandil", "#8a6424"),
-    ("legolas", "Legolas", "Legolas", "#2b6f68"),
-    ("arwen", "Arwen", "Arwen", "#2b6f68"),
-    ("elrond", "Elrond", "Elrond", "#2b6f68"),
-    ("galadriel", "Galadriel", "Galadriel", "#2b6f68"),
-    ("gimli", "Gimli", "Gimli", "#7a4030"),
-    ("treebeard", "Treebeard", "Ağaçsakal", "#4d4a2b"),
-    ("gollum", "Gollum", "Gollum", "#443a52"),
-    ("sauron", "Sauron", "Sauron", "#6e2323"),
-]
-ICON_CARDS = ["gandalf", "frodo_baggins", "aragorn", "legolas"]
-
 
 def source(name):
     found = [p for p in sorted(SRC.iterdir())
@@ -86,44 +58,58 @@ def placeholder(text, color):
     return im
 
 
-def main():
-    SRC.mkdir(exist_ok=True)
-    (OUT / "img").mkdir(parents=True, exist_ok=True)
-    known = {c[0] for c in CARDS} | {"icon"}
-    for p in SRC.iterdir():
-        if not p.name.startswith(".") and p.stem not in known:
-            print(f"UYARI: {p.name} hiçbir karaktere uymuyor, atlandı")
+def same(text):
+    # Sürüm, oyunun dili ne olursa olsun kendi dilinde görünsün.
+    return {"en": text, "tr": text}
 
+
+def build(deck, lang):
+    out = ROOT / lang / deck["folder"][lang]
+    (out / "img").mkdir(parents=True, exist_ok=True)
     items, missing = [], []
-    for cid, en, tr, color in CARDS:
+    for cid, en, tr, color in deck["cards"]:
+        name = {"en": en, "tr": tr}[lang]
         src = source(cid)
         if not src:
             missing.append(cid)
-        (crop(src) if src else placeholder(tr, color)).save(OUT / "img" / f"{cid}.png")
-        items.append({"id": cid, "image": f"img/{cid}.png", "name": {"en": en, "tr": tr}})
+        (crop(src) if src else placeholder(name, color)).save(out / "img" / f"{cid}.png")
+        items.append({"id": cid, "image": f"img/{cid}.png", "name": same(name)})
 
-    src = source("icon")
-    (crop(src) if src else placeholder("LOTR", "#2d3b2a")).save(OUT / "icon.png")
+    src = source(deck["icon"])
+    (crop(src) if src else placeholder(deck["icon_text"][lang], "#2d3b2a")).save(out / "icon.png")
 
     pack = {
         "schema": 2,
-        "id": "deck-lotr",
-        "language": "tr",
-        "title": {"en": "The Lord of the Rings", "tr": "Yüzüklerin Efendisi"},
+        "id": f"{deck['id']}-{lang}",
+        "language": lang,
+        "title": same(deck["title"][lang]),
         "tags": [],
         "cover": "",
         "icon": "icon.png",
         "iconAuto": False,
         "items": items,
-        "iconCards": ICON_CARDS,
-        "iconPick": ICON_CARDS,
+        "iconCards": deck["icon_cards"],
+        "iconPick": deck["icon_cards"],
         "noCopy": False,
     }
-    (OUT / "pack.json").write_text(
+    (out / "pack.json").write_text(
         json.dumps(pack, ensure_ascii=False, indent="\t") + "\n", encoding="utf-8")
-    print(f"{len(items)} kart hazır: {OUT}")
+    print(f"{out.relative_to(ROOT)}: {len(items)} kart hazır")
     if missing:
-        print(f"Resim bekleyen {len(missing)} kart: " + ", ".join(missing))
+        print(f"  Resim bekleyen {len(missing)} kart: " + ", ".join(missing))
+
+
+def main():
+    SRC.mkdir(exist_ok=True)
+    names = [c[0] for d in DECKS for c in d["cards"]] + [d["icon"] for d in DECKS]
+    if len(names) != len(set(names)):
+        raise SystemExit("Aynı id birden fazla kez kullanılmış: tools/decks.py")
+    for p in SRC.iterdir():
+        if not p.name.startswith(".") and p.stem not in names:
+            print(f"UYARI: {p.name} hiçbir karta uymuyor, atlandı")
+    for deck in DECKS:
+        for lang in ("tr", "en"):
+            build(deck, lang)
 
 
 if __name__ == "__main__":

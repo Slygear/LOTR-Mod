@@ -1,0 +1,220 @@
+{
+	"schema": 2,
+	"id": "deck-lotr-places-tr",
+	"language": "tr",
+	"title": {
+		"en": "Yüzüklerin Efendisi: Yerler",
+		"tr": "Yüzüklerin Efendisi: Yerler"
+	},
+	"tags": [],
+	"cover": "",
+	"icon": "icon.png",
+	"iconAuto": false,
+	"items": [
+		{
+			"id": "the_shire",
+			"image": "img/the_shire.png",
+			"name": {
+				"en": "Shire",
+				"tr": "Shire"
+			}
+		},
+		{
+			"id": "bag_end",
+			"image": "img/bag_end.png",
+			"name": {
+				"en": "Çıkın Çıkmazı",
+				"tr": "Çıkın Çıkmazı"
+			}
+		},
+		{
+			"id": "bree",
+			"image": "img/bree.png",
+			"name": {
+				"en": "Bree",
+				"tr": "Bree"
+			}
+		},
+		{
+			"id": "prancing_pony",
+			"image": "img/prancing_pony.png",
+			"name": {
+				"en": "Sıçrayan Midilli",
+				"tr": "Sıçrayan Midilli"
+			}
+		},
+		{
+			"id": "old_forest",
+			"image": "img/old_forest.png",
+			"name": {
+				"en": "Yaşlı Orman",
+				"tr": "Yaşlı Orman"
+			}
+		},
+		{
+			"id": "barrow_downs",
+			"image": "img/barrow_downs.png",
+			"name": {
+				"en": "Höyük Yaylaları",
+				"tr": "Höyük Yaylaları"
+			}
+		},
+		{
+			"id": "weathertop",
+			"image": "img/weathertop.png",
+			"name": {
+				"en": "Fırtınabaşı",
+				"tr": "Fırtınabaşı"
+			}
+		},
+		{
+			"id": "moria",
+			"image": "img/moria.png",
+			"name": {
+				"en": "Moria",
+				"tr": "Moria"
+			}
+		},
+		{
+			"id": "rivendell",
+			"image": "img/rivendell.png",
+			"name": {
+				"en": "Ayrıkvadi",
+				"tr": "Ayrıkvadi"
+			}
+		},
+		{
+			"id": "lothlorien",
+			"image": "img/lothlorien.png",
+			"name": {
+				"en": "Lothlórien",
+				"tr": "Lothlórien"
+			}
+		},
+		{
+			"id": "grey_havens",
+			"image": "img/grey_havens.png",
+			"name": {
+				"en": "Gri Limanlar",
+				"tr": "Gri Limanlar"
+			}
+		},
+		{
+			"id": "mirkwood",
+			"image": "img/mirkwood.png",
+			"name": {
+				"en": "Kuyutorman",
+				"tr": "Kuyutorman"
+			}
+		},
+		{
+			"id": "fangorn_forest",
+			"image": "img/fangorn_forest.png",
+			"name": {
+				"en": "Fangorn Ormanı",
+				"tr": "Fangorn Ormanı"
+			}
+		},
+		{
+			"id": "edoras",
+			"image": "img/edoras.png",
+			"name": {
+				"en": "Edoras",
+				"tr": "Edoras"
+			}
+		},
+		{
+			"id": "helms_deep",
+			"image": "img/helms_deep.png",
+			"name": {
+				"en": "Miğfer Dibi",
+				"tr": "Miğfer Dibi"
+			}
+		},
+		{
+			"id": "lonely_mountain",
+			"image": "img/lonely_mountain.png",
+			"name": {
+				"en": "Yalnız Dağ",
+				"tr": "Yalnız Dağ"
+			}
+		},
+		{
+			"id": "minas_tirith",
+			"image": "img/minas_tirith.png",
+			"name": {
+				"en": "Minas Tirith",
+				"tr": "Minas Tirith"
+			}
+		},
+		{
+			"id": "argonath",
+			"image": "img/argonath.png",
+			"name": {
+				"en": "Argonath",
+				"tr": "Argonath"
+			}
+		},
+		{
+			"id": "paths_of_the_dead",
+			"image": "img/paths_of_the_dead.png",
+			"name": {
+				"en": "Ölülerin Yolları",
+				"tr": "Ölülerin Yolları"
+			}
+		},
+		{
+			"id": "isengard",
+			"image": "img/isengard.png",
+			"name": {
+				"en": "Isengard",
+				"tr": "Isengard"
+			}
+		},
+		{
+			"id": "dead_marshes",
+			"image": "img/dead_marshes.png",
+			"name": {
+				"en": "Ölü Bataklıklar",
+				"tr": "Ölü Bataklıklar"
+			}
+		},
+		{
+			"id": "black_gate",
+			"image": "img/black_gate.png",
+			"name": {
+				"en": "Kara Kapı",
+				"tr": "Kara Kapı"
+			}
+		},
+		{
+			"id": "minas_morgul",
+			"image": "img/minas_morgul.png",
+			"name": {
+				"en": "Minas Morgul",
+				"tr": "Minas Morgul"
+			}
+		},
+		{
+			"id": "mount_doom",
+			"image": "img/mount_doom.png",
+			"name": {
+				"en": "Hüküm Dağı",
+				"tr": "Hüküm Dağı"
+			}
+		}
+	],
+	"iconCards": [
+		"the_shire",
+		"rivendell",
+		"minas_tirith",
+		"mount_doom"
+	],
+	"iconPick": [
+		"the_shire",
+		"rivendell",
+		"minas_tirith",
+		"mount_doom"
+	],
+	"noCopy": false
+}

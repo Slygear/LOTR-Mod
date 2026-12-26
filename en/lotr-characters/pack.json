@@ -1,10 +1,10 @@
 {
 	"schema": 2,
-	"id": "deck-lotr",
-	"language": "tr",
+	"id": "deck-lotr-en",
+	"language": "en",
 	"title": {
 		"en": "The Lord of the Rings",
-		"tr": "Yüzüklerin Efendisi"
+		"tr": "The Lord of the Rings"
 	},
 	"tags": [],
 	"cover": "",
@@ -136,7 +136,7 @@
 			"image": "img/grima_wormtongue.png",
 			"name": {
 				"en": "Gríma Wormtongue",
-				"tr": "Gríma Solucandil"
+				"tr": "Gríma Wormtongue"
 			}
 		},
 		{
@@ -184,7 +184,7 @@
 			"image": "img/treebeard.png",
 			"name": {
 				"en": "Treebeard",
-				"tr": "Ağaçsakal"
+				"tr": "Treebeard"
 			}
 		},
 		{

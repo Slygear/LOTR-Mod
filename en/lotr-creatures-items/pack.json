@@ -1,0 +1,220 @@
+{
+	"schema": 2,
+	"id": "deck-lotr-creatures-items-en",
+	"language": "en",
+	"title": {
+		"en": "The Lord of the Rings: Creatures & Items",
+		"tr": "The Lord of the Rings: Creatures & Items"
+	},
+	"tags": [],
+	"cover": "",
+	"icon": "icon.png",
+	"iconAuto": false,
+	"items": [
+		{
+			"id": "balrog",
+			"image": "img/balrog.png",
+			"name": {
+				"en": "Balrog",
+				"tr": "Balrog"
+			}
+		},
+		{
+			"id": "nazgul",
+			"image": "img/nazgul.png",
+			"name": {
+				"en": "Nazgûl",
+				"tr": "Nazgûl"
+			}
+		},
+		{
+			"id": "fell_beast",
+			"image": "img/fell_beast.png",
+			"name": {
+				"en": "Fell Beast",
+				"tr": "Fell Beast"
+			}
+		},
+		{
+			"id": "shelob",
+			"image": "img/shelob.png",
+			"name": {
+				"en": "Shelob",
+				"tr": "Shelob"
+			}
+		},
+		{
+			"id": "smaug",
+			"image": "img/smaug.png",
+			"name": {
+				"en": "Smaug",
+				"tr": "Smaug"
+			}
+		},
+		{
+			"id": "uruk_hai",
+			"image": "img/uruk_hai.png",
+			"name": {
+				"en": "Uruk-hai",
+				"tr": "Uruk-hai"
+			}
+		},
+		{
+			"id": "warg",
+			"image": "img/warg.png",
+			"name": {
+				"en": "Warg",
+				"tr": "Warg"
+			}
+		},
+		{
+			"id": "cave_troll",
+			"image": "img/cave_troll.png",
+			"name": {
+				"en": "Cave Troll",
+				"tr": "Cave Troll"
+			}
+		},
+		{
+			"id": "watcher_in_the_water",
+			"image": "img/watcher_in_the_water.png",
+			"name": {
+				"en": "Watcher in the Water",
+				"tr": "Watcher in the Water"
+			}
+		},
+		{
+			"id": "mumak",
+			"image": "img/mumak.png",
+			"name": {
+				"en": "Mûmak",
+				"tr": "Mûmak"
+			}
+		},
+		{
+			"id": "great_eagle",
+			"image": "img/great_eagle.png",
+			"name": {
+				"en": "Great Eagle",
+				"tr": "Great Eagle"
+			}
+		},
+		{
+			"id": "shadowfax",
+			"image": "img/shadowfax.png",
+			"name": {
+				"en": "Shadowfax",
+				"tr": "Shadowfax"
+			}
+		},
+		{
+			"id": "one_ring",
+			"image": "img/one_ring.png",
+			"name": {
+				"en": "The One Ring",
+				"tr": "The One Ring"
+			}
+		},
+		{
+			"id": "palantir",
+			"image": "img/palantir.png",
+			"name": {
+				"en": "Palantír",
+				"tr": "Palantír"
+			}
+		},
+		{
+			"id": "sting",
+			"image": "img/sting.png",
+			"name": {
+				"en": "Sting",
+				"tr": "Sting"
+			}
+		},
+		{
+			"id": "anduril",
+			"image": "img/anduril.png",
+			"name": {
+				"en": "Andúril",
+				"tr": "Andúril"
+			}
+		},
+		{
+			"id": "glamdring",
+			"image": "img/glamdring.png",
+			"name": {
+				"en": "Glamdring",
+				"tr": "Glamdring"
+			}
+		},
+		{
+			"id": "mithril_coat",
+			"image": "img/mithril_coat.png",
+			"name": {
+				"en": "Mithril Coat",
+				"tr": "Mithril Coat"
+			}
+		},
+		{
+			"id": "horn_of_gondor",
+			"image": "img/horn_of_gondor.png",
+			"name": {
+				"en": "Horn of Gondor",
+				"tr": "Horn of Gondor"
+			}
+		},
+		{
+			"id": "arkenstone",
+			"image": "img/arkenstone.png",
+			"name": {
+				"en": "The Arkenstone",
+				"tr": "The Arkenstone"
+			}
+		},
+		{
+			"id": "phial_of_galadriel",
+			"image": "img/phial_of_galadriel.png",
+			"name": {
+				"en": "Phial of Galadriel",
+				"tr": "Phial of Galadriel"
+			}
+		},
+		{
+			"id": "elven_cloak",
+			"image": "img/elven_cloak.png",
+			"name": {
+				"en": "Elven Cloak",
+				"tr": "Elven Cloak"
+			}
+		},
+		{
+			"id": "lembas",
+			"image": "img/lembas.png",
+			"name": {
+				"en": "Lembas",
+				"tr": "Lembas"
+			}
+		},
+		{
+			"id": "pipe_weed",
+			"image": "img/pipe_weed.png",
+			"name": {
+				"en": "Pipe-weed",
+				"tr": "Pipe-weed"
+			}
+		}
+	],
+	"iconCards": [
+		"balrog",
+		"smaug",
+		"one_ring",
+		"anduril"
+	],
+	"iconPick": [
+		"balrog",
+		"smaug",
+		"one_ring",
+		"anduril"
+	],
+	"noCopy": false
+}
