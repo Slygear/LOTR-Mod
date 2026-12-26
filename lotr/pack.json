@@ -1,0 +1,220 @@
+{
+	"schema": 2,
+	"id": "deck-lotr",
+	"language": "tr",
+	"title": {
+		"en": "The Lord of the Rings",
+		"tr": "Yüzüklerin Efendisi"
+	},
+	"tags": [],
+	"cover": "",
+	"icon": "icon.png",
+	"iconAuto": false,
+	"items": [
+		{
+			"id": "frodo_baggins",
+			"image": "img/frodo_baggins.png",
+			"name": {
+				"en": "Frodo Baggins",
+				"tr": "Frodo Baggins"
+			}
+		},
+		{
+			"id": "samwise_gamgee",
+			"image": "img/samwise_gamgee.png",
+			"name": {
+				"en": "Samwise Gamgee",
+				"tr": "Samwise Gamgee"
+			}
+		},
+		{
+			"id": "merry_brandybuck",
+			"image": "img/merry_brandybuck.png",
+			"name": {
+				"en": "Merry Brandybuck",
+				"tr": "Merry Brandybuck"
+			}
+		},
+		{
+			"id": "pippin_took",
+			"image": "img/pippin_took.png",
+			"name": {
+				"en": "Pippin Took",
+				"tr": "Pippin Took"
+			}
+		},
+		{
+			"id": "bilbo_baggins",
+			"image": "img/bilbo_baggins.png",
+			"name": {
+				"en": "Bilbo Baggins",
+				"tr": "Bilbo Baggins"
+			}
+		},
+		{
+			"id": "gandalf",
+			"image": "img/gandalf.png",
+			"name": {
+				"en": "Gandalf",
+				"tr": "Gandalf"
+			}
+		},
+		{
+			"id": "saruman",
+			"image": "img/saruman.png",
+			"name": {
+				"en": "Saruman",
+				"tr": "Saruman"
+			}
+		},
+		{
+			"id": "radagast",
+			"image": "img/radagast.png",
+			"name": {
+				"en": "Radagast",
+				"tr": "Radagast"
+			}
+		},
+		{
+			"id": "aragorn",
+			"image": "img/aragorn.png",
+			"name": {
+				"en": "Aragorn",
+				"tr": "Aragorn"
+			}
+		},
+		{
+			"id": "boromir",
+			"image": "img/boromir.png",
+			"name": {
+				"en": "Boromir",
+				"tr": "Boromir"
+			}
+		},
+		{
+			"id": "faramir",
+			"image": "img/faramir.png",
+			"name": {
+				"en": "Faramir",
+				"tr": "Faramir"
+			}
+		},
+		{
+			"id": "denethor",
+			"image": "img/denethor.png",
+			"name": {
+				"en": "Denethor",
+				"tr": "Denethor"
+			}
+		},
+		{
+			"id": "theoden",
+			"image": "img/theoden.png",
+			"name": {
+				"en": "Théoden",
+				"tr": "Théoden"
+			}
+		},
+		{
+			"id": "eowyn",
+			"image": "img/eowyn.png",
+			"name": {
+				"en": "Éowyn",
+				"tr": "Éowyn"
+			}
+		},
+		{
+			"id": "eomer",
+			"image": "img/eomer.png",
+			"name": {
+				"en": "Éomer",
+				"tr": "Éomer"
+			}
+		},
+		{
+			"id": "grima_wormtongue",
+			"image": "img/grima_wormtongue.png",
+			"name": {
+				"en": "Gríma Wormtongue",
+				"tr": "Gríma Solucandil"
+			}
+		},
+		{
+			"id": "legolas",
+			"image": "img/legolas.png",
+			"name": {
+				"en": "Legolas",
+				"tr": "Legolas"
+			}
+		},
+		{
+			"id": "arwen",
+			"image": "img/arwen.png",
+			"name": {
+				"en": "Arwen",
+				"tr": "Arwen"
+			}
+		},
+		{
+			"id": "elrond",
+			"image": "img/elrond.png",
+			"name": {
+				"en": "Elrond",
+				"tr": "Elrond"
+			}
+		},
+		{
+			"id": "galadriel",
+			"image": "img/galadriel.png",
+			"name": {
+				"en": "Galadriel",
+				"tr": "Galadriel"
+			}
+		},
+		{
+			"id": "gimli",
+			"image": "img/gimli.png",
+			"name": {
+				"en": "Gimli",
+				"tr": "Gimli"
+			}
+		},
+		{
+			"id": "treebeard",
+			"image": "img/treebeard.png",
+			"name": {
+				"en": "Treebeard",
+				"tr": "Ağaçsakal"
+			}
+		},
+		{
+			"id": "gollum",
+			"image": "img/gollum.png",
+			"name": {
+				"en": "Gollum",
+				"tr": "Gollum"
+			}
+		},
+		{
+			"id": "sauron",
+			"image": "img/sauron.png",
+			"name": {
+				"en": "Sauron",
+				"tr": "Sauron"
+			}
+		}
+	],
+	"iconCards": [
+		"gandalf",
+		"frodo_baggins",
+		"aragorn",
+		"legolas"
+	],
+	"iconPick": [
+		"gandalf",
+		"frodo_baggins",
+		"aragorn",
+		"legolas"
+	],
+	"noCopy": false
+}
